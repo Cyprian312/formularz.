@@ -1,0 +1,423 @@
+<HTML>
+<HEAD>
+    <TITLE>FORMULARZE Z EGZAMINÓW</TITLE>
+</HEAD>
+<BODY>
+
+    <H1>WSZYSTKIE FORMULARZE Z ZADAŃ EGZAMINACYJNYCH</H1>
+    <HR SIZE="3">
+
+    <H2>FORMULARZ: DODAJ ZADANIE (przewozy.php)</H2>
+    
+    <FORM ACTION="przewozy.php" METHOD="POST">
+        
+        <B>Zadanie do wykonania:</B><BR>
+        <INPUT TYPE="TEXT" NAME="zadanie" SIZE="50" REQUIRED><BR><BR>
+
+        <B>Data realizacji:</B><BR>
+        <INPUT TYPE="DATE" NAME="data_realizacji" REQUIRED><BR><BR>
+        
+        <INPUT TYPE="SUBMIT" NAME="przycisk_dodaj" VALUE="Dodaj"><BR><BR>
+        
+    </FORM>
+    
+    <HR>
+
+    <H2>FORMULARZE: REZERWACJA KSIĄŻEK (biblioteka.php)</H2>
+    
+    <H3>Liryka</H3>
+    <FORM ACTION="biblioteka.php" METHOD="POST">
+        
+        <B>Wybierz tytuł:</B>
+        <SELECT NAME="ksiazka_liryka" REQUIRED>
+            <?php 
+                ECHO "<OPTION VALUE='ksiazka_l'>Kwiaty Polskie</OPTION>";
+                ECHO "<OPTION VALUE='ksiazka_l2'>Poezje Wybrane</OPTION>";
+            ?>
+        </SELECT><BR><BR>
+        
+        <INPUT TYPE="SUBMIT" NAME="rezerwuj_liryka" VALUE="Rezerwuj"><BR>
+        <FONT COLOR="RED">Efekt działania skryptu 3 po rezerwacji Liryki.</FONT>
+    </FORM>
+    
+    <BR><BR>
+
+    <H3>Epika</H3>
+    <FORM ACTION="biblioteka.php" METHOD="POST">
+        
+        <B>Wybierz tytuł:</B>
+        <SELECT NAME="ksiazka_epika" REQUIRED>
+            <?php 
+                ECHO "<OPTION VALUE='ksiazka_e'>Latarnik</OPTION>";
+                ECHO "<OPTION VALUE='ksiazka_e2'>Lalka</OPTION>";
+            ?>
+        </SELECT><BR><BR>
+        
+        <INPUT TYPE="SUBMIT" NAME="rezerwuj_epika" VALUE="Rezerwuj">
+    </FORM>
+
+    <BR><BR>
+
+    <H3>Dramat</H3>
+    <FORM ACTION="biblioteka.php" METHOD="POST">
+        
+        <B>Wybierz tytuł:</B>
+        <SELECT NAME="ksiazka_dramat" REQUIRED>
+            <?php 
+                ECHO "<OPTION VALUE='ksiazka_d'>Dziady</OPTION>";
+                ECHO "<OPTION VALUE='ksiazka_d2'>Moralność Pani Dulskiej</OPTION>";
+            ?>
+        </SELECT><BR><BR>
+        
+        <INPUT TYPE="SUBMIT" NAME="rezerwuj_dramat" VALUE="Rezerwuj">
+    </FORM>
+
+    <HR>
+<BR><BR>
+
+<H2>FORMULARZ: TWÓJ CEL WYPRAWY (index.php)</H2>
+
+<FORM ACTION="index.php" METHOD="POST">
+    
+    <H3>Twój cel wyprawy</H3>
+    
+    <B>Miejsce wycieczki:</B><BR>
+    <SELECT NAME="miejsce_wycieczki" REQUIRED>
+        <?php 
+            // SKRYPT 1: Symulacja wypełniania listy miejsc (wymaga PHP)
+            ECHO "<OPTION VALUE='grecja'>Grecja</OPTION>";
+            ECHO "<OPTION VALUE='egipt'>Egipt</OPTION>";
+            ECHO "<OPTION VALUE='turcja'>Turcja</OPTION>";
+        ?>
+    </SELECT><BR><BR>
+
+    <B>Ile dorosłych?</B><BR>
+    <INPUT TYPE="NUMBER" NAME="liczba_doroslych" MIN="0" VALUE="1" REQUIRED SIZE="5"><BR><BR>
+
+    <B>Ile dzieci?</B><BR>
+    <INPUT TYPE="NUMBER" NAME="liczba_dzieci" MIN="0" VALUE="0" SIZE="5"><BR><BR>
+
+    <B>Termin:</B><BR>
+    <INPUT TYPE="DATE" NAME="termin" REQUIRED><BR><BR>
+
+    <INPUT TYPE="SUBMIT" NAME="przycisk_symulacja" VALUE="Symulacja ceny"><BR><BR>
+    
+    <H4>Koszt wycieczki</H4>
+    <P>Tu pojawi się obliczony koszt wycieczki (Efekt działania skryptu 2).</P>
+
+    <HTML>
+<HEAD>
+    <TITLE>PRYMITYWNY FORMULARZ ZBIORCZY</TITLE>
+</HEAD>
+<BODY>
+
+    <H1>WSZYSTKIE FORMULARZE Z ZADAŃ EGZAMINACYJNYCH</H1>
+    <HR SIZE="3">
+
+    <H2>FORMULARZ: DODAJ ZADANIE (przewozy.php)</H2>
+    
+    <FORM ACTION="przewozy.php" METHOD="POST">
+        
+        <B>Zadanie do wykonania:</B><BR>
+        <INPUT TYPE="TEXT" NAME="zadanie" SIZE="50" REQUIRED><BR><BR>
+
+        <B>Data realizacji:</B><BR>
+        <INPUT TYPE="DATE" NAME="data_realizacji" REQUIRED><BR><BR>
+        
+        <INPUT TYPE="SUBMIT" NAME="przycisk_dodaj" VALUE="Dodaj"><BR><BR>
+        
+    </FORM>
+    
+    <HR>
+
+    <H2>FORMULARZE: REZERWACJA KSIĄŻEK (biblioteka.php)</H2>
+    
+    <H3>Liryka</H3>
+    <FORM ACTION="biblioteka.php" METHOD="POST">
+        
+        <B>Wybierz tytuł:</B>
+        <SELECT NAME="ksiazka_liryka" REQUIRED>
+            <?php 
+                ECHO "<OPTION VALUE='ksiazka_l'>Kwiaty Polskie</OPTION>";
+                ECHO "<OPTION VALUE='ksiazka_l2'>Poezje Wybrane</OPTION>";
+            ?>
+        </SELECT><BR><BR>
+        
+        <INPUT TYPE="SUBMIT" NAME="rezerwuj_liryka" VALUE="Rezerwuj"><BR>
+        <FONT COLOR="RED">Efekt działania skryptu 3 po rezerwacji Liryki.</FONT>
+    </FORM>
+    
+    <BR><BR>
+
+    <H3>Epika</H3>
+    <FORM ACTION="biblioteka.php" METHOD="POST">
+        
+        <B>Wybierz tytuł:</B>
+        <SELECT NAME="ksiazka_epika" REQUIRED>
+            <?php 
+                ECHO "<OPTION VALUE='ksiazka_e'>Latarnik</OPTION>";
+                ECHO "<OPTION VALUE='ksiazka_e2'>Lalka</OPTION>";
+            ?>
+        </SELECT><BR><BR>
+        
+        <INPUT TYPE="SUBMIT" NAME="rezerwuj_epika" VALUE="Rezerwuj">
+    </FORM>
+
+    <BR><BR>
+
+    <H3>Dramat</H3>
+    <FORM ACTION="biblioteka.php" METHOD="POST">
+        
+        <B>Wybierz tytuł:</B>
+        <SELECT NAME="ksiazka_dramat" REQUIRED>
+            <?php 
+                ECHO "<OPTION VALUE='ksiazka_d'>Dziady</OPTION>";
+                ECHO "<OPTION VALUE='ksiazka_d2'>Moralność Pani Dulskiej</OPTION>";
+            ?>
+        </SELECT><BR><BR>
+        
+        <INPUT TYPE="SUBMIT" NAME="rezerwuj_dramat" VALUE="Rezerwuj">
+    </FORM>
+    
+    <HR>
+
+    <H2>FORMULARZ: TWÓJ CEL WYPRAWY (index.php)</H2>
+
+    <FORM ACTION="index.php" METHOD="POST">
+        
+        <H3>Twój cel wyprawy</H3>
+        
+        <B>Miejsce wycieczki:</B><BR>
+        <SELECT NAME="miejsce_wycieczki" REQUIRED>
+            <?php 
+                ECHO "<OPTION VALUE='grecja'>Grecja</OPTION>";
+                ECHO "<OPTION VALUE='egipt'>Egipt</OPTION>";
+                ECHO "<OPTION VALUE='turcja'>Turcja</OPTION>";
+            ?>
+        </SELECT><BR><BR>
+
+        <B>Ile dorosłych?</B><BR>
+        <INPUT TYPE="NUMBER" NAME="liczba_doroslych" MIN="0" VALUE="1" REQUIRED SIZE="5"><BR><BR>
+
+        <B>Ile dzieci?</B><BR>
+        <INPUT TYPE="NUMBER" NAME="liczba_dzieci" MIN="0" VALUE="0" SIZE="5"><BR><BR>
+
+        <B>Termin:</B><BR>
+        <INPUT TYPE="DATE" NAME="termin" REQUIRED><BR><BR>
+
+        <INPUT TYPE="SUBMIT" NAME="przycisk_symulacja" VALUE="Symulacja ceny"><BR><BR>
+        
+        <H4>Koszt wycieczki</H4>
+        <P>Tu pojawi się obliczony koszt wycieczki (Efekt działania skryptu 2).</P>
+
+    </FORM>
+
+    <HR>
+
+    <H2>FORMULARZ I WYNIKI: BAZA SMOKÓW (smoki.php)</H2>
+
+    <FORM ACTION="smoki.php" METHOD="POST">
+        
+        <H3>Baza Smoków</H3>
+        
+        <B>Wybierz Smoka:</B>
+        <SELECT NAME="wybrany_smok" REQUIRED>
+            <?php 
+                ECHO "<OPTION VALUE='czerwony'>Smok Czerwony</OPTION>";
+                ECHO "<OPTION VALUE='wielki'>Smok Wielki</OPTION>";
+                ECHO "<OPTION VALUE='laciak'>Skrzydlaty łaciaty</OPTION>";
+            ?>
+        </SELECT>
+        
+        <INPUT TYPE="SUBMIT" NAME="przycisk_szukaj" VALUE="Szukaj"><BR><BR>
+
+    </FORM>
+
+    <H4>WYNIKI WYSZUKIWANIA:</H4>
+    <TABLE BORDER="1" WIDTH="50%">
+        <TR>
+            <TH>Nazwa</TH>
+            <TH>Długość</TH>
+            <TH>Szerokość</TH>
+        </TR>
+        <?php 
+            // SKRYPT 2: Symulacja wypełniania tabeli (wynik wyszukiwania)
+            ECHO "<TR><TD>Smok Czerwony</TD><TD>15m</TD><TD>4m</TD></TR>";
+        ?>
+    </TABLE>
+    <HR>
+
+    <HR>
+<BR><BR>
+
+<H2>STRONA: ZLECENIA.PHP (Remonty i Gipsowanie)</H2>
+<H1>Malowanie i gipsowanie</H1>
+
+<UL>
+    <LI><A HREF="kontakt.html">Kontakt</A></LI>
+    <LI><A HREF="https://remonty.pl" TARGET="_BLANK">Partnerzy</A></LI>
+</UL>
+
+<HR>
+
+<H2>Dla klientów</H2>
+<FORM ACTION="zlecenia.php" METHOD="POST">
+    
+    <B>Ilu co najmniej pracowników potrzebujesz?</B><BR>
+    <INPUT TYPE="NUMBER" NAME="liczba_pracownikow" MIN="1" REQUIRED><BR><BR>
+    
+    <INPUT TYPE="SUBMIT" NAME="przycisk_szukaj_firm" VALUE="Szukaj firm"><BR><BR>
+    
+    <P>Efekt działania skryptu 1 (Wyniki wyszukiwania firm).</P>
+</FORM>
+
+<HR>
+
+<H2>Dla wykonawców</H2>
+<FORM ACTION="zlecenia.php" METHOD="POST">
+    
+    <B>Wybierz specjalizację:</B><BR>
+    <SELECT NAME="specjalizacja" REQUIRED>
+        <?php 
+            // SKRYPT 2: Symulacja wypełniania listy
+            ECHO "<OPTION VALUE='warszawa'>Warszawa</OPTION>";
+            ECHO "<OPTION VALUE='krakow'>Kraków</OPTION>";
+        ?>
+    </SELECT><BR><BR>
+
+    <B>Usługa:</B><BR>
+    
+    <INPUT TYPE="RADIO" NAME="usluga" VALUE="malowanie" CHECKED> malowanie<BR>
+    <INPUT TYPE="RADIO" NAME="usluga" VALUE="gipsowanie"> gipsowanie<BR><BR>
+    
+    <INPUT TYPE="SUBMIT" NAME="przycisk_szukaj_klientow" VALUE="Szukaj klientów"><BR><BR>
+    
+    <H4>Odebrane Zlecenia:</H4>
+    <UL>
+        <?php 
+            // SKRYPT 3: Symulacja wypełniania listy zleceniami
+            ECHO "<LI>Zlecenie nr 1 (malowanie, 200m2)</LI>";
+            ECHO "<LI>Zlecenie nr 2 (gipsowanie, Warszawa)</LI>";
+        ?>
+    </UL>
+</FORM>
+
+<HR>
+<HR>
+
+    <HR>
+<BR><BR>
+
+<H2>STRONA: INDEX.PHP (Szkolenia i Kursy)</H2>
+<H1>SZKOLENIA</H1>
+<HR>
+
+<TABLE WIDTH="100%" BORDER="0">
+    <TR>
+        <TD WIDTH="50%" VALIGN="TOP">
+            <H3>DOSTĘPNE KURSY (Sekcja Lewa)</H3>
+            <TABLE BORDER="1" CELLPADDING="5">
+                <TR>
+                    <TH>Kurs</TH>
+                    <TH>Nazwa</TH>
+                    <TH>Cena</TH>
+                </TR>
+                <?php 
+                    // SKRYPT 1: Wypełnianie tabeli
+                    ECHO "<TR><TD>HTML</TD><TD>Tworzenie stron</TD><TD>250 PLN</TD></TR>";
+                    ECHO "<TR><TD>CSS</TD><TD>Stylizacja stron</TD><TD>300 PLN</TD></TR>";
+                ?>
+            </TABLE>
+        </TD>
+
+        <TD WIDTH="50%" VALIGN="TOP">
+            <H2>Zapisy na kursy</H2>
+
+            <FORM ACTION="index.php" METHOD="POST">
+                
+                <B>Imię:</B><BR>
+                <INPUT TYPE="TEXT" NAME="imie" REQUIRED><BR><BR>
+
+                <B>Nazwisko:</B><BR>
+                <INPUT TYPE="TEXT" NAME="nazwisko" REQUIRED><BR><BR>
+
+                <B>Wiek:</B><BR>
+                <INPUT TYPE="NUMBER" NAME="wiek" MIN="18" REQUIRED><BR><BR>
+
+                <B>Rodzaj kursu:</B><BR>
+                <SELECT NAME="rodzaj_kursu" REQUIRED>
+                    <?php 
+                        // SKRYPT 2: Wypełnianie listy rozwijanej
+                        ECHO "<OPTION VALUE='html'>HTML</OPTION>";
+                        ECHO "<OPTION VALUE='css'>CSS</OPTION>";
+                        ECHO "<OPTION VALUE='php'>PHP</OPTION>";
+                    ?>
+                </SELECT><BR><BR>
+
+                <INPUT TYPE="SUBMIT" NAME="przycisk_dodaj_dane" VALUE="Dodaj dane"><BR><BR>
+                
+                <P><FONT COLOR="RED">Efekt działania skryptu 3 (np. potwierdzenie zapisu).</FONT></P>
+
+            </FORM>
+        </TD>
+    </TR>
+</TABLE>
+<HR>
+
+<HR>
+<BR><BR>
+
+<H2>STRONA: OPONY.PHP</H2>
+<H1>OPONY</H1>
+<HR>
+
+<TABLE WIDTH="100%" BORDER="0">
+    <TR>
+        <TD WIDTH="30%" VALIGN="TOP" BGCOLOR="#EEEEEE">
+            <H3>Blok Boczny</H3>
+            <P>
+                <?php 
+                    // SKRYPT 1: Efekt działania skryptu 1
+                    ECHO "Dane z bazy (Skrypt 1)";
+                ?>
+            </P>
+            <P>
+                <A HREF="https://opona.pl/" TARGET="_BLANK">więcej ofert</A>
+            </P>
+        </TD>
+
+        <TD WIDTH="70%" VALIGN="TOP">
+
+            <DIV STYLE="border: 1px solid black; padding: 10px; margin-bottom: 10px;">
+                <IMG SRC="opona.png" ALT="Opona"><BR>
+                <H2>Opona dnia</H2>
+                <P>
+                    <?php 
+                        // SKRYPT 2: Efekt działania skryptu 2
+                        ECHO "Opis opony dnia (Skrypt 2)";
+                    ?>
+                </P>
+            </DIV>
+            
+            <DIV STYLE="border: 1px solid black; padding: 10px;">
+                <H2>Najnowsze zamówienie</H2>
+                <P>
+                    <?php 
+                        // SKRYPT 3: Efekt działania skryptu 3
+                        ECHO "Szczegóły zamówienia (Skrypt 3)";
+                    ?>
+                </P>
+            </DIV>
+            
+        </TD>
+    </TR>
+</TABLE>
+
+<HR>
+
+
+</BODY>
+</HTML>
+</FORM>
+</BODY>
+</HTML>
